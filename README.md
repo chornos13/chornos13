@@ -1,6 +1,6 @@
-# Muhammad Syafaat - Frontend Engineer
+# Muhammad Syafaat - Senior Frontend Engineer
 
-Hi, I'm Aat, a Frontend Engineer with 6 years of professional experience. I specialize in building responsive and scalable web applications using JavaScript libraries and tools like React.js, Next.js, Express.js, and Fastify.
+Hi, I'm Aat, a Frontend Engineer with 7 years of professional experience. I specialize in building responsive and scalable web applications using JavaScript libraries and tools like React.js, Next.js, Express.js, and Fastify.
 
 
 ## 👨‍💻 About Me
@@ -25,16 +25,6 @@ I have experience building web applications for private companies, government ag
 - **Testing**: Unit, Integration, E2E, TDD  
 
 - **CI/CD**: Jenkins, GitLab CI, GitHub Actions  
-
-
-## 💼 Current Focus
-Right now, I’m focused on improving a Smart TV app. My role involves ensuring high-quality user experiences and optimizing performance.
-
-## 📚 Mentorship & Leadership
-I lead the Smart TV engineering team and have mentored college and high school interns, helping them develop technical skills in software development.
-
-## 🌱 I’m Always Learning
-I'm continuously improving my skill set in **performance optimization**, **test-driven development (TDD)**, and exploring new technologies to stay on the cutting edge of web development.
 
 ## 📬 Get In Touch
 - **LinkedIn**: [LinkedIn Profile](https://www.linkedin.com/in/muhammad-syafaat/)
